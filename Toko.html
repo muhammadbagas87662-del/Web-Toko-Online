@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sparepart HP - toko suku cadang handphone online">
+  <title>Sparepart HP | Toko Sparepart HP Online</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.csss.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#beranda" aria-label="Sparepart HP beranda"><span class="brand-mark">S</span>SPAREPART<span>HANDPHONE</span></a>
+      <nav class="main-nav" aria-label="Navigasi utama">
+        <a href="#beranda">Beranda</a><a href="#produk">Produk</a></a>
+      </nav>
+      <button class="cart-button" id="openCart" aria-label="Buka keranjang">
+        <span class="cart-icon">▣</span><span>Keranjang</span><b id="cartCount">0</b>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="beranda">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow"><span class="eyebrow-dot"></span> SOLUSI KEBUTUHAN SUKU CADANG HP</span>
+          <h1>Sparepart HP<br>Berkualitas Untuk <em>Semua</em></h1>
+          <p>Temukan Berbagai Suku Cadang Handphone, Mulai Dari LCD, Baterai, Hingga Komponen Dan Aksesori Dengan Harga Bersahabat</p>
+          <a class="primary-link" href="#produk">Jelajahi Produk <span>↗</span></a>
+          <div class="hero-note"><span class="note-stars">★★★★★</span> <strong>Belanja Praktis</strong> Untuk Kebutuhan HP Kamu</div>  
+        </div>
+        <div class="hero-art" aria-label="Ilustrasi suku cadang handphone">
+          <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+          <div class="part-card part-screen"><span>▣</span><small>LCD</small></div>
+          <div class="part-card part-battery"><span>▰</span><small>BATTERY</small></div>
+          <div class="part-card part-tools"><span>⚙</span><small>PARTS</small></div>
+          <div class="floating-tag">SPARE<br><b>PARTS</b></div>
+          <div class="art-caption">REPAIR<br><b>YOUR PHONE.</b></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="benefits" id="keunggulan">
+      <div class="container benefit-grid">
+        <div class="benefit"><span class="benefit-icon">◇</span><div><b>PRODUK PILIHAN</b><small>Untuk Berbagai Kebutuhan HP</small></div></div>
+        <div class="benefit"><span class="benefit-icon">↗</span><div><b>PENGIRIMAN CEPAT</b><small>Dikemas Dengan Aman</small></div></div>
+        <div class="benefit"><span class="benefit-icon">♡</span><div><b>BELANJA NYAMAN</b><small>Pemesanan Mudah Dan Praktis</small></div></div>
+      </div>
+    </section>
+
+    <section class="products-section container" id="produk">
+      <div class="section-heading">
+        <div><span class="eyebrow">PILIHAN TERBAIK</span><h2>PRODUK <em>SPAREPART HP</em></h2><p>Pilih Suku Cadang Handphone Sesuai Kebutuhanmu</p></div>
+        <span class="product-total" id="productTotal">8 Produk Tersedia</span>
+      </div>
+      <div class="toolbar">
+        <label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Cari nama produk..." aria-label="Cari produk"></label>
+        <select id="categoryFilter" aria-label="Filter kategori">
+          <option value="Semua">Semua kategori</option><option value="Layar">Layar</option><option value="Baterai">Baterai</option><option value="Audio">Audio</option><option value="Aksesori">Aksesori</option><option value="Komponen">Komponen</option>
+        </select>
+        <select id="sortFilter" aria-label="Urutkan produk">
+          <option value="default">Urutkan: rekomendasi</option><option value="low">Harga terendah</option><option value="high">Harga tertinggi</option><option value="name">Nama A–Z</option>
+        </select>
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+      <div class="empty-state" id="emptyState" hidden>  
+        <span>⌕</span><h3>Produk tidak ditemukan</h3><p>Coba kata kunci atau kategori lainnya.</p>
+      </div>
+    </section>
+
+    <section class="promo container">
+      <div><span class="eyebrow">PENAWARAN SPESIAL</span><h2>Sparepart Berkualitas,<br><em>HP Kembali Lancar.</em></h2><p>Belanja Lebih Mudah Untuk Kebutuhan Perbaikan Handphone-mu.</p></div>
+      <div class="promo-stamp">SPAREPART<br><b>DEAL</b><small>JUST FOR YOU</small></div>
+    </section>
+  </main>
+
+  <footer><div class="container footer-inner"><a class="brand" href="#beranda"><span class="brand-mark">S</span>SPAREPART<span>HANDPHONE</span></a><p>© 2026 Sparepart HP. Belajar Membuat Web Toko Online.</p><a href="#beranda">Kembali Ke Atas ↑</a></div></footer>
+
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Keranjang belanja" aria-hidden="true">
+    <div class="drawer-header"><div><span class="eyebrow">PESANANMU</span><h2>Keranjang</h2></div><button class="close-button" id="closeCart" aria-label="Tutup keranjang">×</button></div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-summary"><div><span>Subtotal</span><strong id="cartSubtotal">Rp0</strong></div><small>Ongkos Kirim Dihitung Saat Konfirmasi Pesanan.</small><button class="checkout-button" id="checkoutButton">Lanjut Checkout <span>→</span></button></div>
+  </aside>
+
+  <div class="modal-backdrop" id="checkoutModal">
+    <section class="checkout-modal" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle">
+      <div class="drawer-header"><div><span class="eyebrow">SATU LANGKAH LAGI</span><h2 id="checkoutTitle">Checkout</h2></div><button class="close-button" id="closeCheckout" aria-label="Tutup checkout">×</button></div>
+      <div class="checkout-layout">
+        <form id="checkoutForm" novalidate>
+          <label>Nama lengkap<input type="text" id="customerName" placeholder="Nama penerima" required></label>
+          <label>Email<input type="email" id="customerEmail" placeholder="nama@email.com" required></label>
+          <label>Nomor WhatsApp<input type="tel" id="customerPhone" placeholder="08xxxxxxxxxx" required></label>
+          <label>Alamat lengkap<textarea id="customerAddress" rows="3" placeholder="Nama jalan, nomor rumah, kecamatan, kota" required></textarea></label>
+          <label>Metode pembayaran<select id="paymentMethod" required><option value="">Pilih Metode Pembayaran</option><option>Transfer Bank</option><option>COD (Bayar di tempat)</option><option>E-wallet</option></select></label>
+          <p class="form-error" id="formError" role="alert"></p>
+          <button class="checkout-button" type="submit">Buat Pesanan <span>→</span></button>
+        </form>
+        <div class="order-preview"><h3>Ringkasan Pesanan</h3><div id="checkoutItems"></div><div class="preview-total"><span>Total</span><strong id="checkoutTotal">Rp0</strong></div></div>
+      </div>
+    </section>
+  </div>
+
+  <div class="toast" id="toast" role="status"></div>
+</body>
+</html>
